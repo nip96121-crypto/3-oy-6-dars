@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.container{
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+}
+.main__h1{
+    font-weight: 700;
+    font-size: 64px;
+    margin-bottom: 47px;
+}
+.text{
+    margin-bottom: 47px;
+    width: 464px;
+}
+.main__button{
+    width: 193px;
+    border-radius: 90px;
+    padding: 16px 24px 16px 24px;
+    background-color: #0A775F;
+    color: #FFFFFF;
+}
+
+header{
+    background-color: #F3D7B7;
+
+}
+.headre__nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+.header__list{
+    display: flex;
+    gap: 40px;
+}
+.showcase{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.showcase-left .title{
+    font-weight: 700;
+    font-size: 64px;
+    width: 447px;
+     display: flex;
+    align-items: center;
+    
+}
+.showcase-left .desc{
+    font-weight: 400;
+    font-size: 16px;
+    width: 464px;
+    padding: 47px 0;
+    height: 450px;
+      padding-top: 70px;
+}
+.showcase-left button{
+    padding: 16px 24px;
+    background: #0A775F;
+    border-radius: 100px;
+    color: white;
+    border: 1px solid transparent;
+}
+.showcase-left{
+    padding-top: 135px;
+   
+}
+.showcase-right{
+    position: relative;
+}
+.logo{
+    position: absolute;
+    top: -10%;
+    left: -15%;
+}
+.main__h2{
+    text-align: center;
+    margin-top: 47px;
+    margin-bottom: 42px;
+}
+.bola{
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+.main__text{
+   
+    font-size: 22px;
+    padding-left: 319px;
+}
+.main__h3{
+   font-weight: 500;
+   font-size: 48px;
+}
+
+.nevara{
+    display: flex;
+}
+.wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    gap: 40px;
+}
+.footer__ul{
+    display: flex;
+     gap: 40px;
+}
+.footer__l{
+    gap: 40px;
+    display: flex;
+}
+.footer{
+    background-color: #F3D7B7;
+    height: 110px;
+    display: flex;
+    align-items: center;
+}
+.footer__link{
+    color: #000;
+}
+
+.ota{
+    display: flex;
+    padding-top: 160px;
+    height: 510px;
+    
+}
+.p{
+    padding-top: 28px;
+    width: 639px;
+    padding-right: 75px;
+}
+.tit{
+    background-color: #C99B67;
+    margin-top: 133px;
+}
+.tr{
+    padding-left: 50px;
+    align-items: center;
+    padding-top: 109px;
+}
+.we{
+    position: absolute;
+    top: 1239px;
+    left: 854px;
+}
+
+
+
